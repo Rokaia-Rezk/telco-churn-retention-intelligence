@@ -176,8 +176,8 @@ The model is trained on the first load (about 10 seconds) and then cached.
 
 Python, pandas, NumPy, scikit-learn, SHAP, Matplotlib, Streamlit
 
-## Team
+## The Developer 
 
-Rokaia Rezk, Rofaida Essam, Yomna Waleed, Roqia El-Gendy, Ganna Essa
+Rokaia Rezk
 
 [LinkedIn](https://www.linkedin.com/in/rokaia-rezk-0761052bb/) | [GitHub](https://github.com/Rokaia-Rezk)
