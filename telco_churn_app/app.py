@@ -207,7 +207,7 @@ def page_score():
 
 def page_why():
     header("Why customers leave", "What drives churn in the model",
-           "The doctor's requirement: apply Explainable AI (XAI) to the chosen model. Two methods were used on the final Gradient Boosting model, so the result does not depend on a single technique.")
+           " Apply Explainable AI (XAI) to the chosen model. Two methods were used on the final Gradient Boosting model, so the result does not depend on a single technique.")
     t1, t2, t3 = st.tabs(["Most influential features", "Direction of the effect", "Evidence in the data"])
     with t1:
         a, b = st.columns(2)
@@ -295,8 +295,7 @@ folds. 80/20 stratified split (random state 42).
                 "The threshold was chosen from out-of-fold predictions on the training set only.")
     st.markdown("**Limits:** fictional IBM sample data; XAI explains the model but does not prove cause; the threshold assumes a missed churner "
                 "costs more than an unnecessary offer; lost revenue is not profit.")
-    st.markdown("**Project team:** Rokaia Rezk, Rofaida Essam, Yomna Waleed, Roqia El-Gendy, Ganna Essa.")
-
+    
 
 {"Overview": page_overview, "Priority customers": page_priority, "Score a customer": page_score,
  "Why customers leave": page_why, "Segments and offers": page_segments, "Model and method": page_model}[page]()
