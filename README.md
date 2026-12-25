@@ -4,7 +4,7 @@ End-to-end customer churn project on the IBM Telco dataset: a leak-free pipeline
 
 Most churn projects stop at "this customer will leave." This one goes further: it explains **why** each customer is at risk, groups customers into **segments**, and recommends a **retention offer** for each one, all in an app a retention manager can use directly.
 
-**Live demo:**(https://telco-churn-retention-intelligence-k8mucssrfsqjbdac7rfty8.streamlit.app/)
+**Live demo:** [Open the dashboard](https://telco-churn-retention-intelligence-k8mucssrfsqjbdac7rfty8.streamlit.app/)
 
 
 ---
@@ -135,19 +135,14 @@ Scores for customers in the training part of the data are **out-of-fold** predic
 
 ```
 telco-churn-retention-intelligence/
-├── .streamlit/              # Streamlit theme / configuration
+├── .streamlit/                         # Streamlit theme
 ├── telco_churn_app/
-│   ├── app.py               # Streamlit pages
-│   ├── core.py              # Cleaning, pipeline, model, threshold, segments, explanations
-│   ├── charts.py            # Matplotlib charts in the project palette
-│   └── data/
-│       └── telco_churn.csv  # IBM Telco dataset
-├── notebooks/
-│   └── Telco_Churn_Full_Project_Done.ipynb   # Full analysis (EDA, models, XAI, K-Means)
-├── assets/
-│   └── dashboard.png
-├── requirements.txt
-├── .gitignore
+│   ├── app.py                          # Streamlit pages
+│   ├── core.py                         # Cleaning, pipeline, model, segments, explanations
+│   ├── charts.py                       # Matplotlib charts
+│   ├── requirements.txt
+│   └── data/telco_churn.csv            # IBM Telco dataset
+├── Telco_Churn_Full_Project_Done.ipynb # Full analysis (EDA, models, XAI, K-Means)
 └── README.md
 ```
 
@@ -158,7 +153,7 @@ git clone https://github.com/Rokaia-Rezk/telco-churn-retention-intelligence.git
 cd telco-churn-retention-intelligence
 python -m venv venv
 venv\Scripts\activate        # Windows (on Mac/Linux: source venv/bin/activate)
-pip install -r requirements.txt
+pip install -r telco_churn_app/requirements.txt
 streamlit run telco_churn_app/app.py
 ```
 
